@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+
+# Model outputs and large data
+runs/
+*.h5ad
+*.h5
+*.pickle
+*.pkl
+*.npy
+*.npz
+
+# OS
+.DS_Store

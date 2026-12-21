@@ -1,0 +1,25 @@
+{
+  "rank": 64,
+  "reference_rank": 12,
+  "use_reference": false,
+  "repeats": 2,
+  "tv_steps": 160,
+  "tv_strengths": [
+    0.0,
+    0.15,
+    0.5,
+    1.5
+  ],
+  "gains": [
+    0.0,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "contrast_weight": 0.5,
+  "selection_margin": 1.0,
+  "residual_keep": 1.0,
+  "cpu_threads": 4,
+  "deterministic": true,
+  "max_dense_entries": 40000000
+}

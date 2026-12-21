@@ -1,0 +1,791 @@
+[
+  {
+    "kind": "layers",
+    "shape": [
+      256,
+      160
+    ],
+    "raw_log_MSE": 2.22374272019722,
+    "gaussian_log_MSE": 0.33042073583483916,
+    "v3_log_MSE": 0.3366727930662681,
+    "finite": true,
+    "nonnegative": true,
+    "max_rowsum_error": 0.001953125,
+    "audit": {
+      "architecture": "FENCE-ST v3 / cross-fitted programwise fused denoiser",
+      "config": {
+        "rank": 24,
+        "reference_rank": 0,
+        "use_reference": true,
+        "repeats": 2,
+        "tv_steps": 100,
+        "tv_strengths": [
+          0.0,
+          0.15,
+          0.5,
+          1.5
+        ],
+        "gains": [
+          0.0,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "contrast_weight": 0.5,
+        "selection_margin": 1.0,
+        "residual_keep": 0.25,
+        "cpu_threads": 4,
+        "deterministic": true,
+        "max_dense_entries": 40000000
+      },
+      "seed": 3156,
+      "device": "cpu",
+      "seconds": 1.013486051999962,
+      "spacing": 1.0,
+      "edges": 845,
+      "folds": [
+        {
+          "baseline_risk": 1.377748966217041,
+          "selected_risk": 0.7376093864440918,
+          "gain": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.5,
+            0.75,
+            0.5,
+            0.0,
+            0.75,
+            0.5,
+            0.75,
+            0.5
+          ],
+          "lambda": [
+            0.0,
+            0.15000000596046448,
+            0.15000000596046448,
+            0.15000000596046448,
+            0.15000000596046448,
+            0.0,
+            0.0,
+            0.15000000596046448,
+            0.0,
+            0.0,
+            0.15000000596046448,
+            0.0,
+            0.0,
+            0.5,
+            0.5,
+            0.0,
+            1.5,
+            0.5,
+            1.5,
+            0.0,
+            0.5,
+            0.15000000596046448,
+            1.5,
+            0.15000000596046448
+          ],
+          "seed": 3156,
+          "rank": 24,
+          "reference_directions": 0,
+          "expert": "program",
+          "alpha": 0.75,
+          "trials": [
+            {
+              "expert": "raw",
+              "alpha": null,
+              "risk": 3.113365975581109,
+              "paired_block_se": 0.016109893258538725,
+              "eligible": false
+            },
+            {
+              "expert": "program",
+              "alpha": 0.25,
+              "risk": 2.000759283080697,
+              "paired_block_se": 0.0014461576813199722,
+              "eligible": true
+            },
+            {
+              "expert": "program",
+              "alpha": 0.5,
+              "risk": 1.9861789186485113,
+              "paired_block_se": 0.002913055345186554,
+              "eligible": true
+            },
+            {
+              "expert": "program",
+              "alpha": 0.75,
+              "risk": 1.9831424533389508,
+              "paired_block_se": 0.004356140318419953,
+              "eligible": true
+            },
+            {
+              "expert": "program",
+              "alpha": 1.0,
+              "risk": 1.9954884696286173,
+              "paired_block_se": 0.005770183531395148,
+              "eligible": true
+            }
+          ],
+          "gaussian_risk": 2.028015546221286,
+          "selected_gate_risk": 1.9831424533389508,
+          "quarter_count_zero_spots": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "baseline_risk": 1.3950562477111816,
+          "selected_risk": 0.74576336145401,
+          "gain": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.75,
+            0.75,
+            1.0,
+            1.0,
+            0.5,
+            0.0,
+            0.0,
+            0.5,
+            1.0,
+            0.5,
+            0.75,
+            0.5,
+            1.0,
+            0.5,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "lambda": [
+            0.0,
+            0.15000000596046448,
+            0.15000000596046448,
+            0.15000000596046448,
+            0.15000000596046448,
+            0.0,
+            1.5,
+            0.5,
+            0.5,
+            0.15000000596046448,
+            0.0,
+            0.0,
+            0.5,
+            0.5,
+            0.15000000596046448,
+            0.5,
+            1.5,
+            0.5,
+            0.5,
+            1.5,
+            1.5,
+            0.5,
+            0.0,
+            0.0
+          ],
+          "seed": 4165,
+          "rank": 24,
+          "reference_directions": 0,
+          "expert": "program",
+          "alpha": 0.75,
+          "trials": [
+            {
+              "expert": "raw",
+              "alpha": null,
+              "risk": 3.1113610076718032,
+              "paired_block_se": 0.019880394082468715,
+              "eligible": false
+            },
+            {
+              "expert": "program",
+              "alpha": 0.25,
+              "risk": 2.0256566494237633,
+              "paired_block_se": 0.0018453419864716421,
+              "eligible": true
+            },
+            {
+              "expert": "program",
+              "alpha": 0.5,
+              "risk": 2.0074638259597117,
+              "paired_block_se": 0.003934077263081829,
+              "eligible": true
+            },
+            {
+              "expert": "program",
+              "alpha": 0.75,
+              "risk": 2.0003961811307818,
+              "paired_block_se": 0.006234666356979159,
+              "eligible": true
+            },
+            {
+              "expert": "program",
+              "alpha": 1.0,
+              "risk": 2.007527723303065,
+              "paired_block_se": 0.008759941947527343,
+              "eligible": true
+            }
+          ],
+          "gaussian_risk": 2.056313088396564,
+          "selected_gate_risk": 2.0003961811307818,
+          "quarter_count_zero_spots": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "selection_uses_labels": false,
+      "reference_used": false,
+      "note": "Selection risks are not independent test scores or ARI estimates."
+    }
+  },
+  {
+    "kind": "gradient",
+    "shape": [
+      256,
+      160
+    ],
+    "raw_log_MSE": 2.0936403856490626,
+    "gaussian_log_MSE": 0.3584271487475233,
+    "v3_log_MSE": 0.3217046888641898,
+    "finite": true,
+    "nonnegative": true,
+    "max_rowsum_error": 0.001953125,
+    "audit": {
+      "architecture": "FENCE-ST v3 / cross-fitted programwise fused denoiser",
+      "config": {
+        "rank": 24,
+        "reference_rank": 0,
+        "use_reference": true,
+        "repeats": 2,
+        "tv_steps": 100,
+        "tv_strengths": [
+          0.0,
+          0.15,
+          0.5,
+          1.5
+        ],
+        "gains": [
+          0.0,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "contrast_weight": 0.5,
+        "selection_margin": 1.0,
+        "residual_keep": 0.25,
+        "cpu_threads": 4,
+        "deterministic": true,
+        "max_dense_entries": 40000000
+      },
+      "seed": 3156,
+      "device": "cpu",
+      "seconds": 0.5975956109999743,
+      "spacing": 1.0,
+      "edges": 845,
+      "folds": [
+        {
+          "baseline_risk": 1.4876435995101929,
+          "selected_risk": 0.7805323600769043,
+          "gain": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.5,
+            0.5,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            0.5,
+            0.5,
+            1.0,
+            0.5,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.75,
+            0.75,
+            1.0,
+            1.0,
+            1.0,
+            0.5
+          ],
+          "lambda": [
+            0.0,
+            0.15000000596046448,
+            0.15000000596046448,
+            0.15000000596046448,
+            0.15000000596046448,
+            0.5,
+            0.0,
+            0.0,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.0,
+            1.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.15000000596046448
+          ],
+          "seed": 3156,
+          "rank": 24,
+          "reference_directions": 0,
+          "expert": "program",
+          "alpha": 0.5,
+          "trials": [
+            {
+              "expert": "raw",
+              "alpha": null,
+              "risk": 3.562283760122955,
+              "paired_block_se": 0.031269783217203896,
+              "eligible": false
+            },
+            {
+              "expert": "program",
+              "alpha": 0.25,
+              "risk": 2.178331647859886,
+              "paired_block_se": 0.0016329409026476973,
+              "eligible": true
+            },
+            {
+              "expert": "program",
+              "alpha": 0.5,
+              "risk": 2.175804435973987,
+              "paired_block_se": 0.0029659029934255435,
+              "eligible": true
+            },
+            {
+              "expert": "program",
+              "alpha": 0.75,
+              "risk": 2.185613044910133,
+              "paired_block_se": 0.004264013924044546,
+              "eligible": true
+            },
+            {
+              "expert": "program",
+              "alpha": 1.0,
+              "risk": 2.2099901034496723,
+              "paired_block_se": 0.005926785367572409,
+              "eligible": false
+            }
+          ],
+          "gaussian_risk": 2.195196974137798,
+          "selected_gate_risk": 2.175804435973987,
+          "quarter_count_zero_spots": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "baseline_risk": 1.4552675485610962,
+          "selected_risk": 0.777559757232666,
+          "gain": [
+            1.0,
+            0.75,
+            1.0,
+            1.0,
+            0.5,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.5,
+            0.5,
+            1.0,
+            0.5,
+            1.0,
+            1.0,
+            0.5,
+            1.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.75,
+            1.0,
+            1.0
+          ],
+          "lambda": [
+            0.0,
+            0.0,
+            0.15000000596046448,
+            0.15000000596046448,
+            0.15000000596046448,
+            0.5,
+            0.5,
+            0.5,
+            0.0,
+            0.15000000596046448,
+            0.15000000596046448,
+            0.5,
+            0.15000000596046448,
+            0.5,
+            0.5,
+            0.15000000596046448,
+            0.5,
+            1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.5,
+            1.5
+          ],
+          "seed": 4165,
+          "rank": 24,
+          "reference_directions": 0,
+          "expert": "program",
+          "alpha": 0.25,
+          "trials": [
+            {
+              "expert": "raw",
+              "alpha": null,
+              "risk": 3.5860480814240874,
+              "paired_block_se": 0.032572549465377895,
+              "eligible": false
+            },
+            {
+              "expert": "program",
+              "alpha": 0.25,
+              "risk": 2.175624328479171,
+              "paired_block_se": 0.0018669029251271348,
+              "eligible": true
+            },
+            {
+              "expert": "program",
+              "alpha": 0.5,
+              "risk": 2.1801081382203846,
+              "paired_block_se": 0.0033863397688850545,
+              "eligible": true
+            },
+            {
+              "expert": "program",
+              "alpha": 0.75,
+              "risk": 2.1963836380280553,
+              "paired_block_se": 0.00476138967644128,
+              "eligible": false
+            },
+            {
+              "expert": "program",
+              "alpha": 1.0,
+              "risk": 2.2263177940156313,
+              "paired_block_se": 0.006320185419320985,
+              "eligible": false
+            }
+          ],
+          "gaussian_risk": 2.185271541820839,
+          "selected_gate_risk": 2.175624328479171,
+          "quarter_count_zero_spots": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "selection_uses_labels": false,
+      "reference_used": false,
+      "note": "Selection risks are not independent test scores or ARI estimates."
+    }
+  },
+  {
+    "kind": "unstructured",
+    "shape": [
+      256,
+      160
+    ],
+    "raw_log_MSE": 2.2053462266425576,
+    "gaussian_log_MSE": 0.5702336027802329,
+    "v3_log_MSE": 0.5992251525697614,
+    "finite": true,
+    "nonnegative": true,
+    "max_rowsum_error": 0.001953125,
+    "audit": {
+      "architecture": "FENCE-ST v3 / cross-fitted programwise fused denoiser",
+      "config": {
+        "rank": 24,
+        "reference_rank": 0,
+        "use_reference": true,
+        "repeats": 2,
+        "tv_steps": 100,
+        "tv_strengths": [
+          0.0,
+          0.15,
+          0.5,
+          1.5
+        ],
+        "gains": [
+          0.0,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "contrast_weight": 0.5,
+        "selection_margin": 1.0,
+        "residual_keep": 0.25,
+        "cpu_threads": 4,
+        "deterministic": true,
+        "max_dense_entries": 40000000
+      },
+      "seed": 3156,
+      "device": "cpu",
+      "seconds": 0.6735064069999908,
+      "spacing": 1.0,
+      "edges": 845,
+      "folds": [
+        {
+          "baseline_risk": 1.358352780342102,
+          "selected_risk": 0.7510788440704346,
+          "gain": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.75,
+            0.75,
+            0.5,
+            0.5,
+            0.0,
+            0.75,
+            0.5,
+            0.5,
+            0.5,
+            0.75,
+            0.5,
+            0.0,
+            0.5,
+            0.0,
+            0.5,
+            0.5,
+            0.0,
+            0.0,
+            0.5,
+            0.5
+          ],
+          "lambda": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.15000000596046448,
+            0.15000000596046448,
+            0.0,
+            0.5,
+            0.15000000596046448,
+            1.5,
+            0.15000000596046448,
+            1.5,
+            0.15000000596046448,
+            0.0,
+            1.5,
+            0.0,
+            0.15000000596046448,
+            0.5,
+            0.0,
+            0.0,
+            1.5,
+            0.5
+          ],
+          "seed": 3156,
+          "rank": 24,
+          "reference_directions": 0,
+          "expert": "program",
+          "alpha": 1.0,
+          "trials": [
+            {
+              "expert": "raw",
+              "alpha": null,
+              "risk": 3.0902590901590887,
+              "paired_block_se": 0.022960934777895164,
+              "eligible": false
+            },
+            {
+              "expert": "program",
+              "alpha": 0.25,
+              "risk": 2.272847017459571,
+              "paired_block_se": 0.002420569056870394,
+              "eligible": true
+            },
+            {
+              "expert": "program",
+              "alpha": 0.5,
+              "risk": 2.141751724854112,
+              "paired_block_se": 0.0043713749219839336,
+              "eligible": true
+            },
+            {
+              "expert": "program",
+              "alpha": 0.75,
+              "risk": 2.039682657038793,
+              "paired_block_se": 0.005680217453506668,
+              "eligible": true
+            },
+            {
+              "expert": "program",
+              "alpha": 1.0,
+              "risk": 1.99057038705796,
+              "paired_block_se": 0.0062989762664026235,
+              "eligible": true
+            }
+          ],
+          "gaussian_risk": 2.4250467419158666,
+          "selected_gate_risk": 1.99057038705796,
+          "quarter_count_zero_spots": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "baseline_risk": 1.3342113494873047,
+          "selected_risk": 0.7502458691596985,
+          "gain": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.75,
+            0.5,
+            0.0,
+            1.0,
+            1.0,
+            0.5,
+            0.75,
+            0.0,
+            0.5,
+            1.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.5,
+            0.0,
+            1.0,
+            0.0,
+            0.5
+          ],
+          "lambda": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            1.5,
+            0.5,
+            0.15000000596046448,
+            1.5,
+            0.0,
+            0.15000000596046448,
+            0.5,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            1.5,
+            0.0,
+            0.5,
+            0.0,
+            0.15000000596046448
+          ],
+          "seed": 4165,
+          "rank": 24,
+          "reference_directions": 0,
+          "expert": "program",
+          "alpha": 1.0,
+          "trials": [
+            {
+              "expert": "raw",
+              "alpha": null,
+              "risk": 3.10648605581373,
+              "paired_block_se": 0.018161567095796045,
+              "eligible": false
+            },
+            {
+              "expert": "program",
+              "alpha": 0.25,
+              "risk": 2.2991355525795374,
+              "paired_block_se": 0.0035314594979685967,
+              "eligible": true
+            },
+            {
+              "expert": "program",
+              "alpha": 0.5,
+              "risk": 2.1612116422504184,
+              "paired_block_se": 0.006589790853954718,
+              "eligible": true
+            },
+            {
+              "expert": "program",
+              "alpha": 0.75,
+              "risk": 2.052317804237828,
+              "paired_block_se": 0.009068124238494527,
+              "eligible": true
+            },
+            {
+              "expert": "program",
+              "alpha": 1.0,
+              "risk": 1.9975174216087908,
+              "paired_block_se": 0.011350868854681388,
+              "eligible": true
+            }
+          ],
+          "gaussian_risk": 2.4593268082477153,
+          "selected_gate_risk": 1.9975174216087908,
+          "quarter_count_zero_spots": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "selection_uses_labels": false,
+      "reference_used": false,
+      "note": "Selection risks are not independent test scores or ARI estimates."
+    }
+  }
+]
